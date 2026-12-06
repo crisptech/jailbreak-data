@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-06T22:59:48Z",
+ "server": {
+  "online": true,
+  "map": "ba_iplay_jail",
+  "players": 0,
+  "max_players": 32
+ },
+ "leaderboards": {
+  "warden": [],
+  "guard": [],
+  "prisoner": [],
+  "lr": [],
+  "playtime": []
+ },
+ "maps": [],
+ "totals": {
+  "players_seen": 0,
+  "rounds": 0,
+  "hours_played": 0
+ }
+}
