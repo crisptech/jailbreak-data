@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T23:44:54Z",
+ "updated": "2026-12-06T23:59:56Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
-  "players": 0,
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
