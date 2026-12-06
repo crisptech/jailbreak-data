@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:29:53Z",
+ "updated": "2026-12-06T23:44:54Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -15,7 +15,7 @@
  },
  "maps": [],
  "totals": {
-  "players_seen": 0,
+  "players_seen": 1,
   "rounds": 0,
   "hours_played": 0
  }
