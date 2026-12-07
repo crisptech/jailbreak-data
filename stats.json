@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T02:30:13Z",
+ "updated": "2026-12-07T02:40:14Z",
  "server": {
   "online": true,
-  "map": "jb_vipinthemix_v1_2",
+  "map": "ba_iplay_jail",
   "players": 1,
   "max_players": 32
  },
@@ -15,7 +15,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 2.2,
+    "value": 2.3,
     "label": "hours played"
    }
   ]
