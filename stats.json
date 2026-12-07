@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T03:38:32Z",
+ "updated": "2026-12-07T03:53:34Z",
  "server": {
   "online": true,
-  "map": "ba_iplay_jail",
-  "players": 1,
+  "map": "jb_parabellum_xg_v1-1",
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -15,7 +15,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 2.3,
+    "value": 3.1,
     "label": "hours played"
    }
   ]
@@ -24,6 +24,6 @@
  "totals": {
   "players_seen": 1,
   "rounds": 0,
-  "hours_played": 2
+  "hours_played": 3
  }
 }
