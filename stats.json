@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T21:10:18Z",
+ "updated": "2026-12-07T21:24:37Z",
  "server": {
-  "online": true,
-  "map": "jb_parabellum_xg_v1-1",
+  "online": false,
+  "map": "",
   "players": 0,
-  "max_players": 32
+  "max_players": 0
  },
  "leaderboards": {
   "warden": [],
