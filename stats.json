@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T02:20:11Z",
+ "updated": "2026-12-07T02:30:13Z",
  "server": {
   "online": true,
-  "map": "jb_carceris_final_fixed",
+  "map": "jb_vipinthemix_v1_2",
   "players": 1,
   "max_players": 32
  },
@@ -15,7 +15,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 0.1,
+    "value": 2.2,
     "label": "hours played"
    }
   ]
@@ -24,6 +24,6 @@
  "totals": {
   "players_seen": 1,
   "rounds": 0,
-  "hours_played": 0
+  "hours_played": 2
  }
 }
