@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T10:00:31Z",
+ "updated": "2026-12-11T10:11:33Z",
  "server": {
-  "online": false,
-  "map": "",
+  "online": true,
+  "map": "ba_iplay_jail",
   "players": 0,
-  "max_players": 0
+  "max_players": 32
  },
  "leaderboards": {
   "warden": [],
