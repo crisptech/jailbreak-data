@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T22:46:21Z",
+ "updated": "2026-12-11T23:01:23Z",
  "server": {
   "online": true,
-  "map": "ba_jail_electric_razor_v6_2012",
+  "map": "jb_space_jail_v1_fix2",
   "players": 1,
   "max_players": 32
  },
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 3.5,
+    "value": 4.6,
     "label": "hours played"
    },
    {
@@ -67,8 +67,8 @@
   }
  ],
  "totals": {
-  "players_seen": 2,
+  "players_seen": 3,
   "rounds": 6,
-  "hours_played": 4
+  "hours_played": 5
  }
 }
