@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T08:44:06Z",
+ "updated": "2026-12-12T08:54:08Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 7.6,
+    "value": 7.7,
     "label": "hours played"
    },
    {
