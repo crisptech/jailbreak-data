@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T04:31:55Z",
+ "updated": "2026-12-12T04:46:57Z",
  "server": {
   "online": true,
   "map": "ba_jail_mars",
-  "players": 0,
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
