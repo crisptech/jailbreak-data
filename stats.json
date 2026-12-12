@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T00:46:34Z",
+ "updated": "2026-12-12T00:56:35Z",
  "server": {
   "online": true,
   "map": "jb_avalanche",
-  "players": 0,
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
