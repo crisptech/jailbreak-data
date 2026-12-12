@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:47:03Z",
+ "updated": "2026-12-12T05:57:04Z",
  "server": {
   "online": true,
   "map": "ba_jail_mars",
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 4.9,
+    "value": 6.0,
     "label": "hours played"
    },
    {
@@ -69,6 +69,6 @@
  "totals": {
   "players_seen": 3,
   "rounds": 6,
-  "hours_played": 5
+  "hours_played": 6
  }
 }
