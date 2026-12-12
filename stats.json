@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T06:07:51Z",
+ "updated": "2026-12-12T06:18:52Z",
  "server": {
   "online": true,
-  "map": "ba_jail_mars",
+  "map": "jb_carceris_final_fixed",
   "players": 1,
   "max_players": 32
  },
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 6.0,
+    "value": 6.4,
     "label": "hours played"
    },
    {
@@ -69,6 +69,6 @@
  "totals": {
   "players_seen": 3,
   "rounds": 6,
-  "hours_played": 6
+  "hours_played": 7
  }
 }
