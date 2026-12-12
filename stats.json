@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T00:56:35Z",
+ "updated": "2026-12-12T01:06:37Z",
  "server": {
   "online": true,
   "map": "jb_avalanche",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 4.7,
+    "value": 4.9,
     "label": "hours played"
    },
    {
