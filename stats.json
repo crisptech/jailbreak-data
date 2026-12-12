@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T00:16:30Z",
+ "updated": "2026-12-12T00:26:31Z",
  "server": {
   "online": true,
-  "map": "jb_space_jail_v1_fix2",
-  "players": 1,
+  "map": "jb_avalanche",
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
