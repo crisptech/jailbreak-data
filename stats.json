@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:33:54Z",
+ "updated": "2026-12-12T06:43:55Z",
  "server": {
   "online": true,
   "map": "jb_carceris_final_fixed",
@@ -35,7 +35,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 6.4,
+    "value": 6.8,
     "label": "hours played"
    },
    {
