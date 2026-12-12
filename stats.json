@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:15:29Z",
+ "updated": "2026-12-12T23:25:30Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -11,7 +11,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 4,
+    "value": 6,
     "label": "rounds as warden"
    },
    {
@@ -26,7 +26,7 @@
    {
     "name": "karam",
     "steamid64": "76561198083525963",
-    "value": 1,
+    "value": 2,
     "label": "guards killed"
    }
   ],
@@ -42,29 +42,29 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 8.1,
+    "value": 8.3,
     "label": "hours played"
    },
    {
     "name": "karam",
     "steamid64": "76561198083525963",
-    "value": 0.5,
+    "value": 0.6,
     "label": "hours played"
    }
   ]
  },
  "maps": [
   {
+   "name": "ba_iplay_jail",
+   "rounds": 4,
+   "guard_wins": 1,
+   "prisoner_wins": 3
+  },
+  {
    "name": "jb_lego_jail_v4",
    "rounds": 3,
    "guard_wins": 1,
    "prisoner_wins": 2
-  },
-  {
-   "name": "ba_iplay_jail",
-   "rounds": 2,
-   "guard_wins": 1,
-   "prisoner_wins": 1
   },
   {
    "name": "ba_jail_electric_razor_v6_2012",
@@ -75,7 +75,7 @@
  ],
  "totals": {
   "players_seen": 3,
-  "rounds": 7,
+  "rounds": 9,
   "hours_played": 9
  }
 }
