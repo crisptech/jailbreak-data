@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T23:35:32Z",
+ "updated": "2026-12-12T23:45:33Z",
  "server": {
   "online": true,
   "map": "jb_avalanche",
-  "players": 2,
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
@@ -11,7 +11,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 7,
+    "value": 8,
     "label": "rounds as warden"
    },
    {
@@ -48,7 +48,7 @@
    {
     "name": "karam",
     "steamid64": "76561198083525963",
-    "value": 0.8,
+    "value": 0.9,
     "label": "hours played"
    }
   ]
@@ -71,11 +71,17 @@
    "rounds": 2,
    "guard_wins": 2,
    "prisoner_wins": 0
+  },
+  {
+   "name": "jb_avalanche",
+   "rounds": 1,
+   "guard_wins": 1,
+   "prisoner_wins": 0
   }
  ],
  "totals": {
   "players_seen": 3,
-  "rounds": 10,
+  "rounds": 11,
   "hours_played": 9
  }
 }
