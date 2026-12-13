@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T04:35:39Z",
+ "updated": "2026-12-13T04:45:40Z",
  "server": {
   "online": true,
-  "map": "ba_jail_electric_razor_v6_2012",
-  "players": 1,
+  "map": "ba_jail_sand_v3",
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 12.4,
+    "value": 12.9,
     "label": "hours played"
    },
    {
@@ -82,7 +82,7 @@
  "totals": {
   "players_seen": 3,
   "rounds": 11,
-  "hours_played": 13
+  "hours_played": 14
  },
  "shop": {
   "currency": "Smokes",
