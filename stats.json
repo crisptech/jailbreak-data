@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:18:25Z",
+ "updated": "2026-12-13T07:28:36Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1173,7 +1173,7 @@
     "items": [
      {
       "id": "skin_jail_prisoner_p2",
-      "name": "Jail Prisoner | Gray",
+      "name": "Gray Jumpsuit",
       "tier": "Shot Caller",
       "price": 900,
       "hours": 9.0,
@@ -1185,7 +1185,7 @@
      },
      {
       "id": "skin_jail_prisoner_pc",
-      "name": "Jail Prisoner | Khaki",
+      "name": "Khaki Jumpsuit",
       "tier": "Shot Caller",
       "price": 900,
       "hours": 9.0,
@@ -1197,7 +1197,7 @@
      },
      {
       "id": "skin_jail_prisoner_p",
-      "name": "Jail Prisoner | Orange",
+      "name": "Orange Jumpsuit",
       "tier": "Shot Caller",
       "price": 900,
       "hours": 9.0,
@@ -1209,7 +1209,7 @@
      },
      {
       "id": "skin_dekalb_prisoner",
-      "name": "Dekalb Prisoner",
+      "name": "County Inmate",
       "tier": "Shot Caller",
       "price": 1200,
       "hours": 12.0,
@@ -1221,7 +1221,7 @@
      },
      {
       "id": "skin_pursuit_cop",
-      "name": "Pursuit Cop",
+      "name": "Highway Patrol",
       "tier": "Shot Caller",
       "price": 1200,
       "hours": 12.0,
@@ -1232,20 +1232,8 @@
       "group": "Prison and cops"
      },
      {
-      "id": "skin_funny_rat",
-      "name": "Funny Rat",
-      "tier": "Shot Caller",
-      "price": 1500,
-      "hours": 15.0,
-      "limited": 0,
-      "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
-      "colors": [],
-      "special": "",
-      "group": "Funny"
-     },
-     {
       "id": "skin_metro_cop",
-      "name": "Metro Cop",
+      "name": "Civil Protection",
       "tier": "Shot Caller",
       "price": 1500,
       "hours": 15.0,
@@ -1256,20 +1244,20 @@
       "group": "Prison and cops"
      },
      {
-      "id": "skin_crocodile_gena",
-      "name": "Crocodile Gena",
+      "id": "skin_funny_rat",
+      "name": "Sewer Rat",
       "tier": "Shot Caller",
-      "price": 1800,
-      "hours": 18.0,
+      "price": 1500,
+      "hours": 15.0,
       "limited": 0,
-      "description": "Model uploaded by natko (gamebanana.com/mods/220252), any team",
+      "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_funny_frog",
-      "name": "Funny Frog",
+      "name": "Froggy",
       "tier": "Shot Caller",
       "price": 1800,
       "hours": 18.0,
@@ -1277,19 +1265,19 @@
       "description": "Model by debugempty, ported by ransmi (gamebanana.com/mods/597330), CT team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
-      "id": "skin_funny_frog_red",
-      "name": "Funny Frog (red)",
+      "id": "skin_crocodile_gena",
+      "name": "Gena the Crocodile",
       "tier": "Shot Caller",
       "price": 1800,
       "hours": 18.0,
       "limited": 0,
-      "description": "Model by debugempty, ported by ransmi (gamebanana.com/mods/597330), T team",
+      "description": "Model uploaded by natko (gamebanana.com/mods/220252), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_otis_cow",
@@ -1301,7 +1289,19 @@
       "description": "Model by krix-hvter (gamebanana.com/mods/564066), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
+     },
+     {
+      "id": "skin_funny_frog_red",
+      "name": "Red Froggy",
+      "tier": "Shot Caller",
+      "price": 1800,
+      "hours": 18.0,
+      "limited": 0,
+      "description": "Model by debugempty, ported by ransmi (gamebanana.com/mods/597330), T team",
+      "colors": [],
+      "special": "",
+      "group": "Oddballs"
      },
      {
       "id": "skin_bender",
@@ -1317,7 +1317,7 @@
      },
      {
       "id": "skin_funny_rat_clown",
-      "name": "Funny Rat (clown)",
+      "name": "Clown Rat",
       "tier": "Shot Caller",
       "price": 2100,
       "hours": 21.0,
@@ -1325,11 +1325,11 @@
       "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_funny_rat_cowboy",
-      "name": "Funny Rat (cowboy)",
+      "name": "Cowboy Rat",
       "tier": "Shot Caller",
       "price": 2100,
       "hours": 21.0,
@@ -1337,19 +1337,7 @@
       "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
-     },
-     {
-      "id": "skin_baggy_skeleton",
-      "name": "Baggy Jeans Skeleton",
-      "tier": "Kingpin",
-      "price": 2400,
-      "hours": 24.0,
-      "limited": 0,
-      "description": "Model by Gruchk, ported by nwrz0p (gamebanana.com/mods/564728), any team",
-      "colors": [],
-      "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_bart",
@@ -1376,6 +1364,18 @@
       "group": "Cartoons"
      },
      {
+      "id": "skin_baggy_skeleton",
+      "name": "Skater Skeleton",
+      "tier": "Kingpin",
+      "price": 2400,
+      "hours": 24.0,
+      "limited": 0,
+      "description": "Model by Gruchk, ported by nwrz0p (gamebanana.com/mods/564728), any team",
+      "colors": [],
+      "special": "",
+      "group": "Oddballs"
+     },
+     {
       "id": "skin_big_bunny",
       "name": "Big Bunny",
       "tier": "Kingpin",
@@ -1385,11 +1385,11 @@
       "description": "Model by Snah (gamebanana.com/mods/220260), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_tf2_skeleton_blue",
-      "name": "TF2 Skeleton (blue)",
+      "name": "Blue Bonehead",
       "tier": "Kingpin",
       "price": 2700,
       "hours": 27.0,
@@ -1397,11 +1397,11 @@
       "description": "Model by vad36 (gamebanana.com/mods/220255), CT team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_tf2_skeleton_red",
-      "name": "TF2 Skeleton (red)",
+      "name": "Red Bonehead",
       "tier": "Kingpin",
       "price": 2700,
       "hours": 27.0,
@@ -1409,7 +1409,7 @@
       "description": "Model by vad36 (gamebanana.com/mods/220255), T team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_deadpool",
@@ -1433,7 +1433,7 @@
       "description": "Model by Knifelemon (gamebanana.com/mods/220306), any team",
       "colors": [],
       "special": "",
-      "group": "Funny"
+      "group": "Oddballs"
      },
      {
       "id": "skin_catwoman",
