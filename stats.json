@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:59:24Z",
+ "updated": "2026-12-13T20:09:25Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -2261,6 +2261,28 @@
       "hours": 36.0,
       "limited": 0,
       "description": "Wear the administrator. You see it too, from the inside",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_doom_mask",
+      "name": "Doom mask",
+      "tier": "Kingpin",
+      "price": 4500,
+      "hours": 45.0,
+      "limited": 0,
+      "description": "Doctor Doom's iron mask, cut from the Doom skin. Fits over any face",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_doom_hood",
+      "name": "Doom hood",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "The iron mask with Doom's green hood around it",
       "colors": [],
       "special": ""
      }
