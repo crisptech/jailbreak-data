@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T01:55:45Z",
+ "updated": "2026-12-13T02:05:46Z",
  "server": {
   "online": true,
-  "map": "ba_jail_electric_vip_v2",
+  "map": "jb_carceris_final_fixed",
   "players": 1,
   "max_players": 32
  },
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 10.5,
+    "value": 11.0,
     "label": "hours played"
    },
    {
@@ -82,6 +82,6 @@
  "totals": {
   "players_seen": 3,
   "rounds": 11,
-  "hours_played": 11
+  "hours_played": 12
  }
 }
