@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T02:05:46Z",
+ "updated": "2026-12-13T02:15:48Z",
  "server": {
   "online": true,
   "map": "jb_carceris_final_fixed",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 11.0,
+    "value": 11.1,
     "label": "hours played"
    },
    {
