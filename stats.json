@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:29:28Z",
+ "updated": "2026-12-13T16:39:29Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 13.2,
+    "value": 22.5,
     "label": "hours played"
    },
    {
@@ -80,9 +80,9 @@
   }
  ],
  "totals": {
-  "players_seen": 3,
+  "players_seen": 4,
   "rounds": 11,
-  "hours_played": 14
+  "hours_played": 23
  },
  "shop": {
   "currency": "Smokes",
