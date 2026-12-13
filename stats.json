@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:56:28Z",
+ "updated": "2026-12-13T05:06:37Z",
  "server": {
   "online": true,
   "map": "ba_jail_sand_v3",
@@ -284,6 +284,21 @@
       "moving": false
      },
      {
+      "id": "tag_snitch",
+      "name": "Snitch",
+      "tier": "Shot Caller",
+      "price": 900,
+      "hours": 9.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "FFD700"
+      ],
+      "special": "",
+      "text": "[Snitch]",
+      "moving": false
+     },
+     {
       "id": "tag_teamkiller",
       "name": "Teamkiller (Allegedly)",
       "tier": "Shot Caller",
@@ -294,6 +309,22 @@
       "colors": [],
       "special": "",
       "text": "[Teamkiller (Allegedly)]",
+      "moving": false
+     },
+     {
+      "id": "tag_freeday",
+      "name": "Freeday",
+      "tier": "Shot Caller",
+      "price": 1500,
+      "hours": 15.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "5CFF5C",
+       "00B400"
+      ],
+      "special": "",
+      "text": "[Freeday]",
       "moving": false
      },
      {
@@ -323,6 +354,23 @@
       "moving": false
      },
      {
+      "id": "tag_anim_shanked",
+      "name": "Shanked (moving)",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "7A0000",
+       "FF2D2D",
+       "7A0000"
+      ],
+      "special": "",
+      "text": "[Shanked]",
+      "moving": true
+     },
+     {
       "id": "tag_wardens_favorite",
       "name": "Warden's Favorite",
       "tier": "Kingpin",
@@ -330,7 +378,10 @@
       "hours": 30.0,
       "limited": 0,
       "description": "",
-      "colors": [],
+      "colors": [
+       "4D8CFF",
+       "FFFFFF"
+      ],
       "special": "",
       "text": "[Warden's Favorite]",
       "moving": false
@@ -369,6 +420,21 @@
       "moving": false
      },
      {
+      "id": "tag_error",
+      "name": "ERROR",
+      "tier": "Kingpin",
+      "price": 4650,
+      "hours": 46.5,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "FF2D2D"
+      ],
+      "special": "",
+      "text": "[ERROR]",
+      "moving": false
+     },
+     {
       "id": "tag_anim_breakout",
       "name": "Breakout (moving)",
       "tier": "Kingpin",
@@ -404,21 +470,6 @@
       ]
      },
      {
-      "id": "tag_error",
-      "name": "ERROR",
-      "tier": "Kingpin",
-      "price": 6000,
-      "hours": 60.0,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "FF2D2D"
-      ],
-      "special": "",
-      "text": "[ERROR]",
-      "moving": false
-     },
-     {
       "id": "tag_anim_lockdown",
       "name": "LOCKDOWN (moving)",
       "tier": "Kingpin",
@@ -438,40 +489,53 @@
       "id": "tag_lifer",
       "name": "Lifer",
       "tier": "Lifer",
-      "price": 15000,
-      "hours": 150.0,
+      "price": 7500,
+      "hours": 75.0,
       "limited": 0,
       "description": "",
-      "colors": [],
+      "colors": [
+       "FF7518",
+       "FFB347"
+      ],
       "special": "",
       "text": "[Lifer]",
       "moving": false
      },
      {
       "id": "tag_escaped",
-      "name": "Escaped",
+      "name": "Escaped (moving)",
       "tier": "Lifer",
-      "price": 30000,
-      "hours": 300.0,
+      "price": 12000,
+      "hours": 120.0,
       "limited": 10,
       "description": "",
-      "colors": [],
+      "colors": [
+       "5CC8FF",
+       "FFFFFF",
+       "5CC8FF"
+      ],
       "special": "",
       "text": "[Escaped]",
-      "moving": false
+      "moving": true
      },
      {
       "id": "tag_owns_the_warden",
-      "name": "Owns The Warden",
+      "name": "Owns The Warden (moving)",
       "tier": "Lifer",
-      "price": 60000,
-      "hours": 600.0,
+      "price": 18000,
+      "hours": 180.0,
       "limited": 3,
       "description": "",
-      "colors": [],
+      "colors": [
+       "B8860B",
+       "FFD700",
+       "FFF4A3",
+       "FFD700",
+       "B8860B"
+      ],
       "special": "",
       "text": "[Owns The Warden]",
-      "moving": false
+      "moving": true
      }
     ]
    },
@@ -564,6 +628,20 @@
       "moving": false
      },
      {
+      "id": "color_warden_blue",
+      "name": "Warden Blue",
+      "tier": "Fresh Fish",
+      "price": 175,
+      "hours": 1.8,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "4D8CFF"
+      ],
+      "special": "",
+      "moving": false
+     },
+     {
       "id": "color_missing_texture",
       "name": "Missing Texture",
       "tier": "Inmate",
@@ -593,43 +671,13 @@
       "moving": false
      },
      {
-      "id": "color_toxic_spill",
-      "name": "Toxic Spill",
-      "tier": "Shot Caller",
-      "price": 1500,
-      "hours": 15.0,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "00B400",
-       "FFEE00"
-      ],
-      "special": "",
-      "moving": false
-     },
-     {
       "id": "color_bruise",
       "name": "Bruise",
       "tier": "Shot Caller",
-      "price": 1800,
-      "hours": 18.0,
+      "price": 2400,
+      "hours": 24.0,
       "limited": 0,
-      "description": "",
-      "colors": [
-       "6A0DAD",
-       "9ACD32"
-      ],
-      "special": "",
-      "moving": false
-     },
-     {
-      "id": "color_flow_bruise",
-      "name": "Flowing Bruise",
-      "tier": "Kingpin",
-      "price": 3600,
-      "hours": 36.0,
-      "limited": 0,
-      "description": "Shifts every message",
+      "description": "Moves with every message",
       "colors": [
        "6A0DAD",
        "9ACD32"
@@ -638,13 +686,29 @@
       "moving": true
      },
      {
-      "id": "color_flow_toxic",
-      "name": "Flowing Toxic",
-      "tier": "Kingpin",
-      "price": 3600,
-      "hours": 36.0,
+      "id": "color_frostbite",
+      "name": "Frostbite",
+      "tier": "Shot Caller",
+      "price": 2400,
+      "hours": 24.0,
       "limited": 0,
-      "description": "Shifts every message",
+      "description": "Moves with every message",
+      "colors": [
+       "3FA9F5",
+       "BFEFFF",
+       "FFFFFF"
+      ],
+      "special": "flow",
+      "moving": true
+     },
+     {
+      "id": "color_toxic_spill",
+      "name": "Toxic Spill",
+      "tier": "Shot Caller",
+      "price": 2400,
+      "hours": 24.0,
+      "limited": 0,
+      "description": "Moves with every message",
       "colors": [
        "00B400",
        "FFEE00"
@@ -656,8 +720,8 @@
       "id": "color_corrupted",
       "name": "Corrupted",
       "tier": "Kingpin",
-      "price": 4800,
-      "hours": 48.0,
+      "price": 3600,
+      "hours": 36.0,
       "limited": 0,
       "description": "",
       "colors": [
@@ -668,13 +732,29 @@
       "moving": false
      },
      {
-      "id": "color_flow_gold",
-      "name": "Flowing Gold",
+      "id": "color_sunset",
+      "name": "Sunset",
       "tier": "Kingpin",
-      "price": 5400,
-      "hours": 54.0,
+      "price": 3600,
+      "hours": 36.0,
       "limited": 0,
-      "description": "Shifts every message",
+      "description": "Moves with every message",
+      "colors": [
+       "FF7E00",
+       "FF3D7F",
+       "8A2BE2"
+      ],
+      "special": "flow",
+      "moving": true
+     },
+     {
+      "id": "color_gold",
+      "name": "Gold",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "Moves with every message",
       "colors": [
        "B8860B",
        "FFD700",
@@ -686,55 +766,37 @@
       "moving": true
      },
      {
+      "id": "color_rainbow_puke",
+      "name": "Rainbow Puke",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "",
+      "colors": [],
+      "special": "rainbow",
+      "moving": false
+     },
+     {
       "id": "color_flow_rainbow",
       "name": "Flowing Rainbow",
-      "tier": "Kingpin",
-      "price": 7200,
-      "hours": 72.0,
+      "tier": "Lifer",
+      "price": 9000,
+      "hours": 90.0,
       "limited": 0,
-      "description": "Shifts every message",
+      "description": "Moves with every message",
       "colors": [],
       "special": "rainbow",
       "moving": true
      },
      {
-      "id": "color_rainbow_puke",
-      "name": "Rainbow Puke",
-      "tier": "Kingpin",
-      "price": 7200,
-      "hours": 72.0,
-      "limited": 0,
-      "description": "",
-      "colors": [],
-      "special": "rainbow",
-      "moving": false
-     },
-     {
-      "id": "color_gold",
-      "name": "Gold",
-      "tier": "Lifer",
-      "price": 24000,
-      "hours": 240.0,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "B8860B",
-       "FFD700",
-       "FFF4A3",
-       "FFD700",
-       "B8860B"
-      ],
-      "special": "",
-      "moving": false
-     },
-     {
       "id": "color_strobe",
       "name": "Strobe",
       "tier": "Lifer",
-      "price": 45000,
-      "hours": 450.0,
+      "price": 12000,
+      "hours": 120.0,
       "limited": 0,
-      "description": "",
+      "description": "New random colors with every message",
       "colors": [],
       "special": "strobe",
       "moving": false
