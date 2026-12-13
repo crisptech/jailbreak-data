@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:33:39Z",
+ "updated": "2026-12-13T04:35:39Z",
  "server": {
   "online": true,
   "map": "ba_jail_electric_razor_v6_2012",
@@ -87,6 +87,15 @@
  "shop": {
   "currency": "Smokes",
   "rate_per_hour": 100.0,
+  "earn": {
+   "per_minute": 1,
+   "daily": 20,
+   "survive": 3,
+   "warden": 5,
+   "team_win": 2,
+   "lr": 10,
+   "round_min_players": 2
+  },
   "categories": [
    {
     "key": "tag",
