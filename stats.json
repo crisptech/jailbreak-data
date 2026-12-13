@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T05:33:10Z",
+ "updated": "2026-12-13T05:43:12Z",
  "server": {
   "online": true,
-  "map": "jb_minecraft_z_v5e",
-  "players": 1,
+  "map": "jb_carceris_final_fixed",
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 13.1,
+    "value": 13.2,
     "label": "hours played"
    },
    {
