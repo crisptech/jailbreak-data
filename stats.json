@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:43:00Z",
+ "updated": "2026-12-13T06:50:52Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1180,7 +1180,8 @@
       "limited": 0,
       "description": "Model by DottierZaik (gamebanana.com/mods/362223), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_jail_prisoner_pc",
@@ -1191,7 +1192,8 @@
       "limited": 0,
       "description": "Model by DottierZaik (gamebanana.com/mods/362223), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_jail_prisoner_p",
@@ -1202,7 +1204,8 @@
       "limited": 0,
       "description": "Model by DottierZaik (gamebanana.com/mods/362223), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_dekalb_prisoner",
@@ -1213,7 +1216,8 @@
       "limited": 0,
       "description": "Model by Natalya (gamebanana.com/mods/220348), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_pursuit_cop",
@@ -1224,7 +1228,8 @@
       "limited": 0,
       "description": "Model by Kodua (gamebanana.com/mods/323314), CT team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_funny_rat",
@@ -1235,7 +1240,8 @@
       "limited": 0,
       "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_metro_cop",
@@ -1246,7 +1252,8 @@
       "limited": 0,
       "description": "Model by ElysiumLeoSK (gamebanana.com/mods/220197), CT team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Prison and cops"
      },
      {
       "id": "skin_crocodile_gena",
@@ -1257,7 +1264,8 @@
       "limited": 0,
       "description": "Model uploaded by natko (gamebanana.com/mods/220252), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_funny_frog",
@@ -1268,7 +1276,8 @@
       "limited": 0,
       "description": "Model by debugempty, ported by ransmi (gamebanana.com/mods/597330), CT team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_funny_frog_red",
@@ -1279,7 +1288,8 @@
       "limited": 0,
       "description": "Model by debugempty, ported by ransmi (gamebanana.com/mods/597330), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_otis_cow",
@@ -1290,7 +1300,8 @@
       "limited": 0,
       "description": "Model by krix-hvter (gamebanana.com/mods/564066), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_bender",
@@ -1301,7 +1312,8 @@
       "limited": 0,
       "description": "Model by vad36 (gamebanana.com/mods/220256), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Cartoons"
      },
      {
       "id": "skin_funny_rat_clown",
@@ -1312,7 +1324,8 @@
       "limited": 0,
       "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_funny_rat_cowboy",
@@ -1323,7 +1336,8 @@
       "limited": 0,
       "description": "Model ported by nwrz0p (gamebanana.com/mods/565493), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_baggy_skeleton",
@@ -1334,7 +1348,8 @@
       "limited": 0,
       "description": "Model by Gruchk, ported by nwrz0p (gamebanana.com/mods/564728), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_bart",
@@ -1345,7 +1360,8 @@
       "limited": 0,
       "description": "Model by TechKnow (gamebanana.com/mods/395806), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Cartoons"
      },
      {
       "id": "skin_homer",
@@ -1356,7 +1372,8 @@
       "limited": 0,
       "description": "Model by S-Low (gamebanana.com/mods/395806), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Cartoons"
      },
      {
       "id": "skin_big_bunny",
@@ -1367,7 +1384,8 @@
       "limited": 0,
       "description": "Model by Snah (gamebanana.com/mods/220260), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_tf2_skeleton_blue",
@@ -1378,7 +1396,8 @@
       "limited": 0,
       "description": "Model by vad36 (gamebanana.com/mods/220255), CT team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
      },
      {
       "id": "skin_tf2_skeleton_red",
@@ -1389,7 +1408,20 @@
       "limited": 0,
       "description": "Model by vad36 (gamebanana.com/mods/220255), T team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
+     },
+     {
+      "id": "skin_deadpool",
+      "name": "Deadpool",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "Model by natko (gamebanana.com/mods/218777), any team",
+      "colors": [],
+      "special": "",
+      "group": "Marvel"
      },
      {
       "id": "skin_ronald_mcdonald",
@@ -1400,7 +1432,116 @@
       "limited": 0,
       "description": "Model by Knifelemon (gamebanana.com/mods/220306), any team",
       "colors": [],
-      "special": ""
+      "special": "",
+      "group": "Funny"
+     },
+     {
+      "id": "skin_catwoman",
+      "name": "Catwoman",
+      "tier": "Kingpin",
+      "price": 3600,
+      "hours": 36.0,
+      "limited": 0,
+      "description": "Model from gamebanana.com/mods/218754, any team",
+      "colors": [],
+      "special": "",
+      "group": "DC"
+     },
+     {
+      "id": "skin_deadpool_pm",
+      "name": "Deadpool (classic)",
+      "tier": "Kingpin",
+      "price": 3600,
+      "hours": 36.0,
+      "limited": 0,
+      "description": "Port by nereo (gamebanana.com/mods/654321), any team",
+      "colors": [],
+      "special": "",
+      "group": "Marvel"
+     },
+     {
+      "id": "skin_joker",
+      "name": "The Joker",
+      "tier": "Kingpin",
+      "price": 3600,
+      "hours": 36.0,
+      "limited": 0,
+      "description": "Textures from gamebanana.com/mods/218776 on the stock Leet model, any team",
+      "colors": [],
+      "special": "",
+      "group": "DC"
+     },
+     {
+      "id": "skin_captain_america",
+      "name": "Captain America",
+      "tier": "Kingpin",
+      "price": 4200,
+      "hours": 42.0,
+      "limited": 0,
+      "description": "Model by vad36 (gamebanana.com/mods/220315), any team",
+      "colors": [],
+      "special": "",
+      "group": "Marvel"
+     },
+     {
+      "id": "skin_harley",
+      "name": "Harley Quinn",
+      "tier": "Kingpin",
+      "price": 4200,
+      "hours": 42.0,
+      "limited": 0,
+      "description": "Arkham Asylum model by S-Low (gamebanana.com/mods/218760), any team",
+      "colors": [],
+      "special": "",
+      "group": "DC"
+     },
+     {
+      "id": "skin_thor",
+      "name": "Thor",
+      "tier": "Lifer",
+      "price": 4800,
+      "hours": 48.0,
+      "limited": 0,
+      "description": "Garry's Mod model by Kryptonite (Steam Workshop 1372622824), ported to CS:S, any team",
+      "colors": [],
+      "special": "",
+      "group": "Marvel"
+     },
+     {
+      "id": "skin_titan_joker",
+      "name": "Titan Joker",
+      "tier": "Lifer",
+      "price": 4800,
+      "hours": 48.0,
+      "limited": 0,
+      "description": "Arkham Asylum Titan Joker by kodua (gamebanana.com/mods/313872), made for knives, any team",
+      "colors": [],
+      "special": "",
+      "group": "DC"
+     },
+     {
+      "id": "skin_batman",
+      "name": "Batman",
+      "tier": "Lifer",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "Garry's Mod model (Steam Workshop 141049673), ported to CS:S, any team",
+      "colors": [],
+      "special": "",
+      "group": "DC"
+     },
+     {
+      "id": "skin_spiderman",
+      "name": "Spider-Man",
+      "tier": "Lifer",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "Garry's Mod model (Steam Workshop 188506510), ported to CS:S, any team",
+      "colors": [],
+      "special": "",
+      "group": "Marvel"
      }
     ]
    },
