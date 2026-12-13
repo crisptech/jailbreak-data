@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:50:57Z",
+ "updated": "2026-12-13T04:05:59Z",
  "server": {
   "online": true,
   "map": "ba_jail_electric_razor_v6_2012",
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 11.7,
+    "value": 12.3,
     "label": "hours played"
    },
    {
