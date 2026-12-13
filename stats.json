@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:50:52Z",
+ "updated": "2026-12-13T06:53:22Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1442,7 +1442,7 @@
       "price": 3600,
       "hours": 36.0,
       "limited": 0,
-      "description": "Model from gamebanana.com/mods/218754, any team",
+      "description": "Model by vad36 (gamebanana.com/mods/218754), any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1466,7 +1466,7 @@
       "price": 3600,
       "hours": 36.0,
       "limited": 0,
-      "description": "Textures from gamebanana.com/mods/218776 on the stock Leet model, any team",
+      "description": "Textures by -Emperor-Doom- (gamebanana.com/mods/218776) on the stock Leet model, any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1490,7 +1490,7 @@
       "price": 4200,
       "hours": 42.0,
       "limited": 0,
-      "description": "Arkham Asylum model by S-Low (gamebanana.com/mods/218760), any team",
+      "description": "Arkham Asylum model by s-low (gamebanana.com/mods/218760), any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1514,7 +1514,7 @@
       "price": 4800,
       "hours": 48.0,
       "limited": 0,
-      "description": "Arkham Asylum Titan Joker by kodua (gamebanana.com/mods/313872), made for knives, any team",
+      "description": "Arkham Asylum model by Kodua (gamebanana.com/mods/313872), any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1526,7 +1526,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "Garry's Mod model (Steam Workshop 141049673), ported to CS:S, any team",
+      "description": "Garry's Mod model by S-low, Redman23 and Jason278 (Steam Workshop 141049673), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1538,7 +1538,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "Garry's Mod model (Steam Workshop 188506510), ported to CS:S, any team",
+      "description": "Garry's Mod model by DeltaWolf (Steam Workshop 188506510), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "Marvel"
