@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:19:33Z",
+ "updated": "2026-12-13T17:34:07Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1728,6 +1728,48 @@
       "special": ""
      },
      {
+      "id": "tracer_bolt_blue",
+      "name": "Blue Plasma Bolt",
+      "tier": "Shot Caller",
+      "price": 1800,
+      "hours": 18.0,
+      "limited": 0,
+      "description": "Shots fly as short blue plasma bolts with a white-hot core, slower than a bullet",
+      "colors": [
+       "3070FF"
+      ],
+      "special": "",
+      "style": "bolt"
+     },
+     {
+      "id": "tracer_bolt_red",
+      "name": "Red Plasma Bolt",
+      "tier": "Shot Caller",
+      "price": 1800,
+      "hours": 18.0,
+      "limited": 0,
+      "description": "Shots fly as short red plasma bolts with a white-hot core, slower than a bullet",
+      "colors": [
+       "FF2A2A"
+      ],
+      "special": "",
+      "style": "bolt"
+     },
+     {
+      "id": "tracer_dragon",
+      "name": "Dragon's Breath",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "A stream of fire from your barrel to wherever you hit, with sparks",
+      "colors": [
+       "FF8020"
+      ],
+      "special": "",
+      "style": "dragon"
+     },
+     {
       "id": "tracer_rainbow",
       "name": "Rainbow",
       "tier": "Kingpin",
@@ -1737,6 +1779,49 @@
       "description": "Animated, the tracer color cycles through every color",
       "colors": [],
       "special": "rainbow"
+     },
+     {
+      "id": "tracer_lightning",
+      "name": "Lightning",
+      "tier": "Kingpin",
+      "price": 4200,
+      "hours": 42.0,
+      "limited": 0,
+      "description": "Every shot is a crackling lightning bolt, with an electric splash where it lands",
+      "colors": [
+       "9CC8FF"
+      ],
+      "special": "",
+      "style": "lightning"
+     },
+     {
+      "id": "tracer_helix",
+      "name": "Double Helix",
+      "tier": "Kingpin",
+      "price": 4800,
+      "hours": 48.0,
+      "limited": 0,
+      "description": "Two strands, cyan and pink, spiral around every shot",
+      "colors": [
+       "00E5FF",
+       "FF40F0"
+      ],
+      "special": "",
+      "style": "helix"
+     },
+     {
+      "id": "tracer_rail",
+      "name": "Railgun",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "A glowing rail beam that hangs in the air and fades, with a shockwave ring where it hits",
+      "colors": [
+       "40A0FF"
+      ],
+      "special": "",
+      "style": "rail"
      }
     ]
    },
