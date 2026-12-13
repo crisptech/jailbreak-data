@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:44:15Z",
+ "updated": "2026-12-13T18:54:16Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -2150,7 +2150,7 @@
       "price": 900,
       "hours": 9.0,
       "limited": 0,
-      "description": "Got milk? You do not see it yourself, everyone else does",
+      "description": "Got milk? You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2161,7 +2161,7 @@
       "price": 900,
       "hours": 9.0,
       "limited": 0,
-      "description": "A traffic cone on your head. You do not see it yourself, everyone else does",
+      "description": "A traffic cone on your head. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2172,7 +2172,7 @@
       "price": 1200,
       "hours": 12.0,
       "limited": 0,
-      "description": "A metal bucket worn upside down. You do not see it yourself, everyone else does",
+      "description": "A metal bucket worn upside down. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2183,7 +2183,7 @@
       "price": 1200,
       "hours": 12.0,
       "limited": 0,
-      "description": "Prison kitchen chic. You do not see it yourself, everyone else does",
+      "description": "Prison kitchen chic. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2194,7 +2194,7 @@
       "price": 1500,
       "hours": 15.0,
       "limited": 0,
-      "description": "Party animal. You do not see it yourself, everyone else does",
+      "description": "Party animal. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2205,7 +2205,7 @@
       "price": 1800,
       "hours": 18.0,
       "limited": 0,
-      "description": "Melon head. You do not see it yourself, everyone else does",
+      "description": "Melon head. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2216,7 +2216,7 @@
       "price": 2400,
       "hours": 24.0,
       "limited": 0,
-      "description": "A little cactus growing out of your head. You do not see it yourself, everyone else does",
+      "description": "A little cactus growing out of your head. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2227,7 +2227,7 @@
       "price": 2400,
       "hours": 24.0,
       "limited": 0,
-      "description": "Nobody will ever find you. You do not see it yourself, everyone else does",
+      "description": "Nobody will ever find you. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2238,7 +2238,7 @@
       "price": 3000,
       "hours": 30.0,
       "limited": 0,
-      "description": "A potted plant from cs_office. You do not see it yourself, everyone else does",
+      "description": "A potted plant from cs_office. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2249,7 +2249,7 @@
       "price": 3000,
       "hours": 30.0,
       "limited": 0,
-      "description": "A real hat, from the de_tides gift shop. You do not see it yourself, everyone else does",
+      "description": "A real hat, from the de_tides gift shop. You see it too, from the inside",
       "colors": [],
       "special": ""
      },
@@ -2260,7 +2260,7 @@
       "price": 3600,
       "hours": 36.0,
       "limited": 0,
-      "description": "Wear the administrator. You do not see it yourself, everyone else does",
+      "description": "Wear the administrator. You see it too, from the inside",
       "colors": [],
       "special": ""
      }
