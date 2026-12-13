@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T05:23:08Z",
+ "updated": "2026-12-13T05:33:10Z",
  "server": {
   "online": true,
-  "map": "jb_lego_jail_v4",
+  "map": "jb_minecraft_z_v5e",
   "players": 1,
   "max_players": 32
  },
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 13.0,
+    "value": 13.1,
     "label": "hours played"
    },
    {
