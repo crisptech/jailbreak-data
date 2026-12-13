@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:17:33Z",
+ "updated": "2026-12-13T06:17:57Z",
  "server": {
   "online": true,
   "map": "jb_carceris_final_fixed",
@@ -1910,6 +1910,205 @@
       "description": "Rainbow grenades that change color in flight and explode into confetti",
       "colors": [],
       "special": "rainbow"
+     }
+    ]
+   },
+   {
+    "key": "hat",
+    "name": "Hats",
+    "items": [
+     {
+      "id": "hat_milk",
+      "name": "Milk carton",
+      "tier": "Inmate",
+      "price": 900,
+      "hours": 9.0,
+      "limited": 0,
+      "description": "Got milk? You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_cone",
+      "name": "Traffic cone",
+      "tier": "Inmate",
+      "price": 900,
+      "hours": 9.0,
+      "limited": 0,
+      "description": "A traffic cone on your head. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_bucket",
+      "name": "Bucket",
+      "tier": "Inmate",
+      "price": 1200,
+      "hours": 12.0,
+      "limited": 0,
+      "description": "A metal bucket worn upside down. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_pot",
+      "name": "Cooking pot",
+      "tier": "Inmate",
+      "price": 1200,
+      "hours": 12.0,
+      "limited": 0,
+      "description": "Prison kitchen chic. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_lampshade",
+      "name": "Lampshade",
+      "tier": "Shot Caller",
+      "price": 1500,
+      "hours": 15.0,
+      "limited": 0,
+      "description": "Party animal. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_melon",
+      "name": "Watermelon",
+      "tier": "Shot Caller",
+      "price": 1800,
+      "hours": 18.0,
+      "limited": 0,
+      "description": "Melon head. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_cactus",
+      "name": "Cactus",
+      "tier": "Shot Caller",
+      "price": 2400,
+      "hours": 24.0,
+      "limited": 0,
+      "description": "A little cactus growing out of your head. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_box",
+      "name": "Cardboard box",
+      "tier": "Shot Caller",
+      "price": 2400,
+      "hours": 24.0,
+      "limited": 0,
+      "description": "Nobody will ever find you. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_plant",
+      "name": "Office plant",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "A potted plant from cs_office. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_sunhat",
+      "name": "Sun hat",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "A real hat, from the de_tides gift shop. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "hat_breen",
+      "name": "Breen's head",
+      "tier": "Kingpin",
+      "price": 3600,
+      "hours": 36.0,
+      "limited": 0,
+      "description": "Wear the administrator. You do not see it yourself, everyone else does",
+      "colors": [],
+      "special": ""
+     }
+    ]
+   },
+   {
+    "key": "unusual",
+    "name": "Unusual effects",
+    "items": [
+     {
+      "id": "fx_flames",
+      "name": "Hellfire",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "A crown of flickering flames. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "fx_stars",
+      "name": "Orbiting stars",
+      "tier": "Kingpin",
+      "price": 7200,
+      "hours": 72.0,
+      "limited": 0,
+      "description": "Five gold stars spinning around your head, like you just got knocked out. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "fx_plasma",
+      "name": "Plasma orbit",
+      "tier": "Kingpin",
+      "price": 7200,
+      "hours": 72.0,
+      "limited": 0,
+      "description": "Three plasma embers circling a blue halo. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "fx_storm",
+      "name": "Storm",
+      "tier": "Lifer",
+      "price": 9000,
+      "hours": 90.0,
+      "limited": 0,
+      "description": "Lightning crackles over your head. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "fx_rainbow",
+      "name": "Rainbow halo",
+      "tier": "Lifer",
+      "price": 12000,
+      "hours": 120.0,
+      "limited": 0,
+      "description": "A ring of lights that cycles through every color. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
+     },
+     {
+      "id": "fx_krackle",
+      "name": "Krackle halo",
+      "tier": "Lifer",
+      "price": 15000,
+      "hours": 150.0,
+      "limited": 0,
+      "description": "Doom's Kirby Krackle energy circling a green glow. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "colors": [],
+      "special": ""
      }
     ]
    }
