@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:34:21Z",
+ "updated": "2026-12-13T19:49:22Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 24.6,
+    "value": 24.8,
     "label": "hours played"
    },
    {
