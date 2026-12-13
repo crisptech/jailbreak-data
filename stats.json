@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:06:37Z",
+ "updated": "2026-12-13T05:14:37Z",
  "server": {
   "online": true,
   "map": "ba_jail_sand_v3",
@@ -284,21 +284,6 @@
       "moving": false
      },
      {
-      "id": "tag_snitch",
-      "name": "Snitch",
-      "tier": "Shot Caller",
-      "price": 900,
-      "hours": 9.0,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "FFD700"
-      ],
-      "special": "",
-      "text": "[Snitch]",
-      "moving": false
-     },
-     {
       "id": "tag_teamkiller",
       "name": "Teamkiller (Allegedly)",
       "tier": "Shot Caller",
@@ -309,22 +294,6 @@
       "colors": [],
       "special": "",
       "text": "[Teamkiller (Allegedly)]",
-      "moving": false
-     },
-     {
-      "id": "tag_freeday",
-      "name": "Freeday",
-      "tier": "Shot Caller",
-      "price": 1500,
-      "hours": 15.0,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "5CFF5C",
-       "00B400"
-      ],
-      "special": "",
-      "text": "[Freeday]",
       "moving": false
      },
      {
@@ -354,37 +323,58 @@
       "moving": false
      },
      {
-      "id": "tag_anim_shanked",
-      "name": "Shanked (moving)",
-      "tier": "Kingpin",
-      "price": 3000,
-      "hours": 30.0,
+      "id": "tag_anim_1hp",
+      "name": "1 HP (moving)",
+      "tier": "Shot Caller",
+      "price": 2400,
+      "hours": 24.0,
       "limited": 0,
-      "description": "",
+      "description": "Pulses blood red",
       "colors": [
-       "7A0000",
+       "5A0000",
        "FF2D2D",
-       "7A0000"
+       "5A0000"
       ],
       "special": "",
-      "text": "[Shanked]",
+      "text": "[1 HP]",
       "moving": true
      },
      {
-      "id": "tag_wardens_favorite",
-      "name": "Warden's Favorite",
+      "id": "tag_anim_loading",
+      "name": "Loading... (moving)",
       "tier": "Kingpin",
       "price": 3000,
       "hours": 30.0,
       "limited": 0,
-      "description": "",
+      "description": "The dots never finish",
       "colors": [
-       "4D8CFF",
+       "7D848C",
        "FFFFFF"
       ],
       "special": "",
-      "text": "[Warden's Favorite]",
-      "moving": false
+      "text": "[Loading...]",
+      "moving": true,
+      "frames": [
+       "[Loading.]",
+       "[Loading..]",
+       "[Loading...]"
+      ]
+     },
+     {
+      "id": "tag_anim_freekill",
+      "name": "Free Kill (moving)",
+      "tier": "Kingpin",
+      "price": 3600,
+      "hours": 36.0,
+      "limited": 0,
+      "description": "Flashing warning stripes",
+      "colors": [
+       "FF2D2D",
+       "FFFFFF"
+      ],
+      "special": "alternate",
+      "text": "[Free Kill]",
+      "moving": true
      },
      {
       "id": "tag_anim_wanted",
@@ -402,6 +392,29 @@
       "special": "",
       "text": "[WANTED]",
       "moving": true
+     },
+     {
+      "id": "tag_anim_ping",
+      "name": "Ping 999 (moving)",
+      "tier": "Kingpin",
+      "price": 4200,
+      "hours": 42.0,
+      "limited": 0,
+      "description": "Your connection, live",
+      "colors": [
+       "5CFF5C",
+       "FFEE00",
+       "FF2D2D"
+      ],
+      "special": "",
+      "text": "[Ping 999]",
+      "moving": true,
+      "frames": [
+       "[Ping 999]",
+       "[Ping 420]",
+       "[Ping 69]",
+       "[Ping 1]"
+      ]
      },
      {
       "id": "tag_missing_textures",
@@ -470,6 +483,28 @@
       ]
      },
      {
+      "id": "tag_anim_vac",
+      "name": "VAC (moving)",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "Glitches with every message",
+      "colors": [
+       "FF2D2D",
+       "FFFFFF"
+      ],
+      "special": "alternate",
+      "text": "[VAC]",
+      "moving": true,
+      "frames": [
+       "[VAC]",
+       "[V4C]",
+       "[VA<]",
+       "[V@C]"
+      ]
+     },
+     {
       "id": "tag_anim_lockdown",
       "name": "LOCKDOWN (moving)",
       "tier": "Kingpin",
@@ -486,46 +521,51 @@
       "moving": true
      },
      {
-      "id": "tag_lifer",
-      "name": "Lifer",
+      "id": "tag_anim_svcheats",
+      "name": "sv_cheats 1 (moving)",
       "tier": "Lifer",
-      "price": 7500,
-      "hours": 75.0,
+      "price": 9000,
+      "hours": 90.0,
       "limited": 0,
-      "description": "",
+      "description": "Types itself out like the console",
       "colors": [
-       "FF7518",
-       "FFB347"
+       "4AF626"
       ],
       "special": "",
-      "text": "[Lifer]",
-      "moving": false
+      "text": "[sv_cheats 1]",
+      "moving": true,
+      "frames": [
+       "[s]",
+       "[sv_]",
+       "[sv_ch]",
+       "[sv_chea]",
+       "[sv_cheats]",
+       "[sv_cheats 1]",
+       "[sv_cheats 1]",
+       "[sv_cheats 1]"
+      ]
      },
      {
-      "id": "tag_escaped",
-      "name": "Escaped (moving)",
+      "id": "tag_anim_hackusated",
+      "name": "Hackusated (moving)",
       "tier": "Lifer",
       "price": 12000,
       "hours": 120.0,
-      "limited": 10,
-      "description": "",
-      "colors": [
-       "5CC8FF",
-       "FFFFFF",
-       "5CC8FF"
-      ],
-      "special": "",
-      "text": "[Escaped]",
+      "limited": 0,
+      "description": "New random colors with every message",
+      "colors": [],
+      "special": "strobe",
+      "text": "[Hackusated]",
       "moving": true
      },
      {
-      "id": "tag_owns_the_warden",
-      "name": "Owns The Warden (moving)",
+      "id": "tag_anim_unbannable",
+      "name": "Unbannable (moving)",
       "tier": "Lifer",
-      "price": 18000,
-      "hours": 180.0,
+      "price": 30000,
+      "hours": 300.0,
       "limited": 3,
-      "description": "",
+      "description": "Moving gold. Only 3 will ever exist",
       "colors": [
        "B8860B",
        "FFD700",
@@ -534,7 +574,7 @@
        "B8860B"
       ],
       "special": "",
-      "text": "[Owns The Warden]",
+      "text": "[Unbannable]",
       "moving": true
      }
     ]
@@ -628,20 +668,6 @@
       "moving": false
      },
      {
-      "id": "color_warden_blue",
-      "name": "Warden Blue",
-      "tier": "Fresh Fish",
-      "price": 175,
-      "hours": 1.8,
-      "limited": 0,
-      "description": "",
-      "colors": [
-       "4D8CFF"
-      ],
-      "special": "",
-      "moving": false
-     },
-     {
       "id": "color_missing_texture",
       "name": "Missing Texture",
       "tier": "Inmate",
@@ -686,17 +712,17 @@
       "moving": true
      },
      {
-      "id": "color_frostbite",
-      "name": "Frostbite",
+      "id": "color_console",
+      "name": "Console",
       "tier": "Shot Caller",
       "price": 2400,
       "hours": 24.0,
       "limited": 0,
-      "description": "Moves with every message",
+      "description": "Old console green, moves with every message",
       "colors": [
-       "3FA9F5",
-       "BFEFFF",
-       "FFFFFF"
+       "2E8B2E",
+       "4AF626",
+       "D0FFD0"
       ],
       "special": "flow",
       "moving": true
@@ -717,6 +743,22 @@
       "moving": true
      },
      {
+      "id": "color_cherry_cola",
+      "name": "Cherry Cola",
+      "tier": "Shot Caller",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "Moves with every message",
+      "colors": [
+       "8B0000",
+       "C0392B",
+       "F5E6CC"
+      ],
+      "special": "flow",
+      "moving": true
+     },
+     {
       "id": "color_corrupted",
       "name": "Corrupted",
       "tier": "Kingpin",
@@ -732,17 +774,35 @@
       "moving": false
      },
      {
-      "id": "color_sunset",
-      "name": "Sunset",
+      "id": "color_vaporwave",
+      "name": "Vaporwave",
       "tier": "Kingpin",
       "price": 3600,
       "hours": 36.0,
       "limited": 0,
       "description": "Moves with every message",
       "colors": [
-       "FF7E00",
-       "FF3D7F",
-       "8A2BE2"
+       "FF4FD8",
+       "9B5CFF",
+       "4FE3FF"
+      ],
+      "special": "flow",
+      "moving": true
+     },
+     {
+      "id": "color_chrome",
+      "name": "Chrome",
+      "tier": "Kingpin",
+      "price": 4800,
+      "hours": 48.0,
+      "limited": 0,
+      "description": "A shine that runs along your name",
+      "colors": [
+       "8C8C8C",
+       "E0E0E0",
+       "FFFFFF",
+       "E0E0E0",
+       "8C8C8C"
       ],
       "special": "flow",
       "moving": true
@@ -761,6 +821,23 @@
        "FFF4A3",
        "FFD700",
        "B8860B"
+      ],
+      "special": "flow",
+      "moving": true
+     },
+     {
+      "id": "color_holo",
+      "name": "Holo",
+      "tier": "Kingpin",
+      "price": 6000,
+      "hours": 60.0,
+      "limited": 0,
+      "description": "Pastel holo sticker shimmer",
+      "colors": [
+       "FFB3DE",
+       "B3FFE0",
+       "D3B3FF",
+       "B3E5FF"
       ],
       "special": "flow",
       "moving": true
