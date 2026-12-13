@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T02:45:50Z",
+ "updated": "2026-12-13T02:55:52Z",
  "server": {
   "online": true,
   "map": "jb_carceris_final_fixed",
-  "players": 0,
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
