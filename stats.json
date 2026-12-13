@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:45:40Z",
+ "updated": "2026-12-13T04:56:28Z",
  "server": {
   "online": true,
   "map": "ba_jail_sand_v3",
@@ -395,7 +395,13 @@
       "colors": [],
       "special": "strobe",
       "text": "[ALARM]",
-      "moving": true
+      "moving": true,
+      "frames": [
+       "[ALARM]",
+       "(ALARM)",
+       "<ALARM>",
+       "(ALARM)"
+      ]
      },
      {
       "id": "tag_error",
@@ -484,7 +490,8 @@
       "colors": [
        "FF2D2D"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_dust2",
@@ -497,7 +504,8 @@
       "colors": [
        "D8B66A"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_flashbang",
@@ -510,7 +518,8 @@
       "colors": [
        "FFFFFF"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_hostage",
@@ -523,7 +532,8 @@
       "colors": [
        "FF8C1A"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_night_vision",
@@ -536,7 +546,8 @@
       "colors": [
        "5CFF5C"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_office",
@@ -549,7 +560,8 @@
       "colors": [
        "E8F5B0"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_missing_texture",
@@ -562,7 +574,8 @@
       "colors": [
        "FF00FF"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_fresh_wound",
@@ -576,7 +589,8 @@
        "7A0000",
        "FF2D2D"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_toxic_spill",
@@ -590,7 +604,8 @@
        "00B400",
        "FFEE00"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_bruise",
@@ -604,7 +619,8 @@
        "6A0DAD",
        "9ACD32"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_flow_bruise",
@@ -618,7 +634,8 @@
        "6A0DAD",
        "9ACD32"
       ],
-      "special": "flow"
+      "special": "flow",
+      "moving": true
      },
      {
       "id": "color_flow_toxic",
@@ -632,7 +649,8 @@
        "00B400",
        "FFEE00"
       ],
-      "special": "flow"
+      "special": "flow",
+      "moving": true
      },
      {
       "id": "color_corrupted",
@@ -646,7 +664,8 @@
        "9B30FF",
        "808080"
       ],
-      "special": "alternate"
+      "special": "alternate",
+      "moving": false
      },
      {
       "id": "color_flow_gold",
@@ -663,7 +682,8 @@
        "FFD700",
        "B8860B"
       ],
-      "special": "flow"
+      "special": "flow",
+      "moving": true
      },
      {
       "id": "color_flow_rainbow",
@@ -674,7 +694,8 @@
       "limited": 0,
       "description": "Shifts every message",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "moving": true
      },
      {
       "id": "color_rainbow_puke",
@@ -685,7 +706,8 @@
       "limited": 0,
       "description": "",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "moving": false
      },
      {
       "id": "color_gold",
@@ -702,7 +724,8 @@
        "FFD700",
        "B8860B"
       ],
-      "special": ""
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_strobe",
@@ -713,7 +736,8 @@
       "limited": 0,
       "description": "",
       "colors": [],
-      "special": "strobe"
+      "special": "strobe",
+      "moving": false
      }
     ]
    },
