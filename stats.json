@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:58:39Z",
+ "updated": "2026-12-13T08:13:41Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1466,7 +1466,7 @@
       "price": 3600,
       "hours": 36.0,
       "limited": 0,
-      "description": "Textures by -Emperor-Doom- (gamebanana.com/mods/218776) on the stock Leet model, any team",
+      "description": "Arkham City model, Garry's Mod port by True (Steam Workshop 467140020), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "DC"
@@ -1502,7 +1502,7 @@
       "price": 4800,
       "hours": 48.0,
       "limited": 0,
-      "description": "Garry's Mod model by Kryptonite (Steam Workshop 1372622824), ported to CS:S, any team",
+      "description": "Marvel Rivals model, Garry's Mod port by Majka (Steam Workshop 3439027764), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "Marvel"
@@ -1526,7 +1526,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "Garry's Mod model by S-low, Redman23 and Jason278 (Steam Workshop 141049673), ported to CS:S, any team",
+      "description": "Arkham City model, Garry's Mod port by MatMADNESS and PlumpZombie (Steam Workshop 3339689455), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "DC"
