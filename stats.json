@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T05:14:37Z",
+ "updated": "2026-12-13T05:23:08Z",
  "server": {
   "online": true,
-  "map": "ba_jail_sand_v3",
-  "players": 0,
+  "map": "jb_lego_jail_v4",
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
@@ -42,7 +42,7 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 12.9,
+    "value": 13.0,
     "label": "hours played"
    },
    {
@@ -284,6 +284,21 @@
       "moving": false
      },
      {
+      "id": "tag_snitch",
+      "name": "Snitch",
+      "tier": "Shot Caller",
+      "price": 900,
+      "hours": 9.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "FFD700"
+      ],
+      "special": "",
+      "text": "[Snitch]",
+      "moving": false
+     },
+     {
       "id": "tag_teamkiller",
       "name": "Teamkiller (Allegedly)",
       "tier": "Shot Caller",
@@ -359,6 +374,39 @@
        "[Loading..]",
        "[Loading...]"
       ]
+     },
+     {
+      "id": "tag_anim_shanked",
+      "name": "Shanked (moving)",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "7A0000",
+       "FF2D2D",
+       "7A0000"
+      ],
+      "special": "",
+      "text": "[Shanked]",
+      "moving": true
+     },
+     {
+      "id": "tag_wardens_favorite",
+      "name": "Warden's Favorite",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "4D8CFF",
+       "FFFFFF"
+      ],
+      "special": "",
+      "text": "[Warden's Favorite]",
+      "moving": false
      },
      {
       "id": "tag_anim_freekill",
@@ -521,6 +569,22 @@
       "moving": true
      },
      {
+      "id": "tag_lifer",
+      "name": "Lifer",
+      "tier": "Lifer",
+      "price": 7500,
+      "hours": 75.0,
+      "limited": 0,
+      "description": "",
+      "colors": [
+       "FF7518",
+       "FFB347"
+      ],
+      "special": "",
+      "text": "[Lifer]",
+      "moving": false
+     },
+     {
       "id": "tag_anim_svcheats",
       "name": "sv_cheats 1 (moving)",
       "tier": "Lifer",
@@ -546,6 +610,23 @@
       ]
      },
      {
+      "id": "tag_escaped",
+      "name": "Escaped (moving)",
+      "tier": "Lifer",
+      "price": 12000,
+      "hours": 120.0,
+      "limited": 10,
+      "description": "",
+      "colors": [
+       "5CC8FF",
+       "FFFFFF",
+       "5CC8FF"
+      ],
+      "special": "",
+      "text": "[Escaped]",
+      "moving": true
+     },
+     {
       "id": "tag_anim_hackusated",
       "name": "Hackusated (moving)",
       "tier": "Lifer",
@@ -557,6 +638,25 @@
       "special": "strobe",
       "text": "[Hackusated]",
       "moving": true
+     },
+     {
+      "id": "tag_owns_the_warden",
+      "name": "Owns The Warden",
+      "tier": "Lifer",
+      "price": 18000,
+      "hours": 180.0,
+      "limited": 3,
+      "description": "",
+      "colors": [
+       "B8860B",
+       "FFD700",
+       "FFF4A3",
+       "FFD700",
+       "B8860B"
+      ],
+      "special": "",
+      "text": "[Owns The Warden]",
+      "moving": false
      },
      {
       "id": "tag_anim_unbannable",
@@ -814,7 +914,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "Moves with every message",
+      "description": "",
       "colors": [
        "B8860B",
        "FFD700",
@@ -822,8 +922,8 @@
        "FFD700",
        "B8860B"
       ],
-      "special": "flow",
-      "moving": true
+      "special": "",
+      "moving": false
      },
      {
       "id": "color_holo",
@@ -853,18 +953,6 @@
       "colors": [],
       "special": "rainbow",
       "moving": false
-     },
-     {
-      "id": "color_flow_rainbow",
-      "name": "Flowing Rainbow",
-      "tier": "Lifer",
-      "price": 9000,
-      "hours": 90.0,
-      "limited": 0,
-      "description": "Moves with every message",
-      "colors": [],
-      "special": "rainbow",
-      "moving": true
      },
      {
       "id": "color_strobe",
