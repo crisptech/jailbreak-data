@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:19:12Z",
+ "updated": "2026-12-13T18:29:13Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -2277,7 +2277,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "A crown of flickering flames. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "A crown of flickering flames. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      },
@@ -2288,7 +2288,7 @@
       "price": 7200,
       "hours": 72.0,
       "limited": 0,
-      "description": "Five gold stars spinning around your head, like you just got knocked out. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "Five gold stars spinning around your head, like you just got knocked out. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      },
@@ -2299,7 +2299,7 @@
       "price": 7200,
       "hours": 72.0,
       "limited": 0,
-      "description": "Three plasma embers circling a blue halo. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "Three plasma embers circling a blue halo. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      },
@@ -2310,7 +2310,7 @@
       "price": 9000,
       "hours": 90.0,
       "limited": 0,
-      "description": "Lightning crackles over your head. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "Lightning crackles over your head. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      },
@@ -2321,7 +2321,7 @@
       "price": 12000,
       "hours": 120.0,
       "limited": 0,
-      "description": "A ring of lights that cycles through every color. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "A ring of lights that cycles through every color. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      },
@@ -2332,7 +2332,7 @@
       "price": 15000,
       "hours": 150.0,
       "limited": 0,
-      "description": "Doom's Kirby Krackle energy circling a green glow. Floats over your head and turns, with or without a hat. Everyone but you sees it",
+      "description": "Doom's Kirby Krackle energy circling a green glow. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
       "special": ""
      }
