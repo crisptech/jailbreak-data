@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:19:56Z",
+ "updated": "2026-12-14T01:34:57Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -2271,7 +2271,7 @@
       "price": 4500,
       "hours": 45.0,
       "limited": 0,
-      "description": "Doctor Doom's steel mask, cut from the Doom skin. It replaces your head",
+      "description": "Doctor Doom's steel mask, cut from the Doom skin",
       "colors": [],
       "special": ""
      },
@@ -2282,7 +2282,7 @@
       "price": 6000,
       "hours": 60.0,
       "limited": 0,
-      "description": "The steel mask with Doom's green hood around it. It replaces your head",
+      "description": "The steel mask with Doom's green hood around it",
       "colors": [],
       "special": ""
      }
