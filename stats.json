@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:20:07Z",
+ "updated": "2026-12-14T03:29:02Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -1699,7 +1699,8 @@
       "colors": [
        "3080FF"
       ],
-      "special": ""
+      "special": "",
+      "style": "bullet"
      },
      {
       "id": "tracer_green",
@@ -1712,7 +1713,8 @@
       "colors": [
        "40FF40"
       ],
-      "special": ""
+      "special": "",
+      "style": "bullet"
      },
      {
       "id": "tracer_red",
@@ -1725,7 +1727,8 @@
       "colors": [
        "FF3030"
       ],
-      "special": ""
+      "special": "",
+      "style": "bullet"
      },
      {
       "id": "tracer_bolt_blue",
@@ -1778,7 +1781,8 @@
       "limited": 0,
       "description": "Animated, the tracer color cycles through every color",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "style": "bullet"
      },
      {
       "id": "tracer_lightning",
@@ -1838,7 +1842,8 @@
       "limited": 0,
       "description": "Sparks fly where you die",
       "colors": [],
-      "special": ""
+      "special": "",
+      "death": "sparks"
      },
      {
       "id": "death_smoke",
@@ -1849,7 +1854,8 @@
       "limited": 0,
       "description": "A puff of smoke where you die",
       "colors": [],
-      "special": ""
+      "special": "",
+      "death": "smoke"
      },
      {
       "id": "death_confetti",
@@ -1860,7 +1866,8 @@
       "limited": 0,
       "description": "Colorful confetti bursts where you die",
       "colors": [],
-      "special": ""
+      "special": "",
+      "death": "confetti"
      },
      {
       "id": "death_explode",
@@ -1871,7 +1878,8 @@
       "limited": 0,
       "description": "You blow up where you die (looks only, no damage)",
       "colors": [],
-      "special": ""
+      "special": "",
+      "death": "explode"
      }
     ]
    },
@@ -1888,7 +1896,8 @@
       "limited": 0,
       "description": "Bullets splat blue paint on walls",
       "colors": [],
-      "special": ""
+      "special": "",
+      "paint": "blue"
      },
      {
       "id": "paint_green",
@@ -1899,7 +1908,8 @@
       "limited": 0,
       "description": "Bullets splat green paint on walls",
       "colors": [],
-      "special": ""
+      "special": "",
+      "paint": "green"
      },
      {
       "id": "paint_red",
@@ -1910,7 +1920,8 @@
       "limited": 0,
       "description": "Bullets splat red paint on walls",
       "colors": [],
-      "special": ""
+      "special": "",
+      "paint": "red"
      },
      {
       "id": "paint_rainbow",
@@ -1921,7 +1932,8 @@
       "limited": 0,
       "description": "Every bullet splats a random color",
       "colors": [],
-      "special": ""
+      "special": "",
+      "paint": "rainbow"
      }
     ]
    },
@@ -1940,7 +1952,8 @@
       "colors": [
        "FFC800"
       ],
-      "special": ""
+      "special": "",
+      "vm_skin": 1
      },
      {
       "id": "gun_ice",
@@ -1953,7 +1966,8 @@
       "colors": [
        "60D0FF"
       ],
-      "special": ""
+      "special": "",
+      "vm_skin": 2
      },
      {
       "id": "gun_toxic",
@@ -1966,7 +1980,8 @@
       "colors": [
        "40FF20"
       ],
-      "special": ""
+      "special": "",
+      "vm_skin": 3
      },
      {
       "id": "gun_rainbow",
@@ -1977,7 +1992,8 @@
       "limited": 0,
       "description": "Your weapon flows through every color, in first person too on the 10 main guns",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "vm_skin": 4
      }
     ]
    },
@@ -1994,7 +2010,8 @@
       "limited": 0,
       "description": "Throw a banana. Peels everywhere",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/cs_italy/bananna.mdl"
      },
      {
       "id": "nade_melon",
@@ -2005,7 +2022,8 @@
       "limited": 0,
       "description": "Throw a watermelon. It bursts into chunks",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/watermelon01.mdl"
      },
      {
       "id": "nade_cone",
@@ -2016,7 +2034,8 @@
       "limited": 0,
       "description": "Throw a traffic cone. Cones fly out with a car horn",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/trafficcone001a.mdl"
      },
      {
       "id": "nade_chair",
@@ -2027,7 +2046,8 @@
       "limited": 0,
       "description": "Throw a full office chair. Squeaky chairs everywhere",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/cs_office/chair_office.mdl"
      },
      {
       "id": "nade_toilet",
@@ -2038,7 +2058,8 @@
       "limited": 0,
       "description": "Throw a toilet. It flushes when it goes off",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/cs_militia/toilet.mdl"
      },
      {
       "id": "nade_doll",
@@ -2049,7 +2070,8 @@
       "limited": 0,
       "description": "Throw a doll. It laughs like a madman when it goes off",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_c17/doll01.mdl"
      },
      {
       "id": "nade_toxic",
@@ -2062,7 +2084,8 @@
       "colors": [
        "39FF14"
       ],
-      "special": ""
+      "special": "",
+      "boom": "sparks"
      },
      {
       "id": "nade_void",
@@ -2075,7 +2098,8 @@
       "colors": [
        "8A2BE2"
       ],
-      "special": ""
+      "special": "",
+      "boom": "ring"
      },
      {
       "id": "nade_plasma",
@@ -2088,7 +2112,8 @@
       "colors": [
        "00E5FF"
       ],
-      "special": ""
+      "special": "",
+      "boom": "nova"
      },
      {
       "id": "nade_breen",
@@ -2099,7 +2124,8 @@
       "limited": 0,
       "description": "Throw a stone bust. It shatters",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_combine/breenbust.mdl"
      },
      {
       "id": "nade_inferno",
@@ -2113,7 +2139,8 @@
        "FF3000",
        "FFB000"
       ],
-      "special": ""
+      "special": "",
+      "boom": "nova"
      },
      {
       "id": "nade_hula",
@@ -2124,7 +2151,9 @@
       "limited": 0,
       "description": "A rainbow hula doll with a trail. Shouts it's a party and explodes into confetti",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "model": "models/props_lab/huladoll.mdl",
+      "boom": "confetti"
      },
      {
       "id": "nade_party",
@@ -2135,7 +2164,8 @@
       "limited": 0,
       "description": "Rainbow grenades that change color in flight and explode into confetti",
       "colors": [],
-      "special": "rainbow"
+      "special": "rainbow",
+      "boom": "confetti"
      }
     ]
    },
@@ -2152,7 +2182,8 @@
       "limited": 0,
       "description": "Got milk? You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/garbage_milkcarton002a.mdl"
      },
      {
       "id": "hat_cone",
@@ -2163,7 +2194,8 @@
       "limited": 0,
       "description": "A traffic cone on your head. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/trafficcone001a.mdl"
      },
      {
       "id": "hat_bucket",
@@ -2174,7 +2206,8 @@
       "limited": 0,
       "description": "A metal bucket worn upside down. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/metalbucket01a.mdl"
      },
      {
       "id": "hat_pot",
@@ -2185,7 +2218,8 @@
       "limited": 0,
       "description": "Prison kitchen chic. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_c17/metalpot001a.mdl"
      },
      {
       "id": "hat_lampshade",
@@ -2196,7 +2230,8 @@
       "limited": 0,
       "description": "Party animal. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_c17/lampshade001a.mdl"
      },
      {
       "id": "hat_melon",
@@ -2207,7 +2242,8 @@
       "limited": 0,
       "description": "Melon head. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/watermelon01.mdl"
      },
      {
       "id": "hat_cactus",
@@ -2218,7 +2254,8 @@
       "limited": 0,
       "description": "A little cactus growing out of your head. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/de_inferno/cactus2.mdl"
      },
      {
       "id": "hat_box",
@@ -2229,7 +2266,8 @@
       "limited": 0,
       "description": "Nobody will ever find you. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_junk/cardboard_box004a.mdl"
      },
      {
       "id": "hat_plant",
@@ -2240,7 +2278,8 @@
       "limited": 0,
       "description": "A potted plant from cs_office. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/cs_office/plant01.mdl"
      },
      {
       "id": "hat_sunhat",
@@ -2251,7 +2290,8 @@
       "limited": 0,
       "description": "A real hat, from the de_tides gift shop. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props/de_tides/vending_hat.mdl"
      },
      {
       "id": "hat_breen",
@@ -2262,7 +2302,8 @@
       "limited": 0,
       "description": "Wear the administrator. You see it too, from the inside",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/props_combine/breenbust.mdl"
      },
      {
       "id": "hat_doom_mask",
@@ -2273,7 +2314,8 @@
       "limited": 0,
       "description": "Doctor Doom's steel mask, cut from the Doom skin",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/jbs/hats/doom_mask3.mdl"
      },
      {
       "id": "hat_doom_hood",
@@ -2284,7 +2326,8 @@
       "limited": 0,
       "description": "The steel mask with Doom's green hood around it",
       "colors": [],
-      "special": ""
+      "special": "",
+      "model": "models/jbs/hats/doom_hood3.mdl"
      }
     ]
    },
@@ -2301,7 +2344,8 @@
       "limited": 0,
       "description": "A crown of flickering flames. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "flames"
      },
      {
       "id": "fx_stars",
@@ -2312,7 +2356,8 @@
       "limited": 0,
       "description": "Five gold stars spinning around your head, like you just got knocked out. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "stars"
      },
      {
       "id": "fx_plasma",
@@ -2323,7 +2368,8 @@
       "limited": 0,
       "description": "Three plasma embers circling a blue halo. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "plasma"
      },
      {
       "id": "fx_storm",
@@ -2334,7 +2380,8 @@
       "limited": 0,
       "description": "Lightning crackles over your head. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "storm"
      },
      {
       "id": "fx_rainbow",
@@ -2345,7 +2392,8 @@
       "limited": 0,
       "description": "A ring of lights that cycles through every color. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "rainbow"
      },
      {
       "id": "fx_krackle",
@@ -2356,7 +2404,8 @@
       "limited": 0,
       "description": "Doom's Kirby Krackle energy circling a green glow. Floats over your head and turns, with or without a hat. Everyone sees it, you too when you look up",
       "colors": [],
-      "special": ""
+      "special": "",
+      "effect": "krackle"
      }
     ]
    }
