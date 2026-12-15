@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T02:33:16Z",
+ "updated": "2026-12-15T02:48:18Z",
  "server": {
   "online": true,
-  "map": "jb_lego_jail_v4",
+  "map": "ba_jail_lockdown_final",
   "players": 0,
   "max_players": 32
  },
@@ -1431,6 +1431,18 @@
       "hours": 30.0,
       "limited": 0,
       "description": "Model by Knifelemon (gamebanana.com/mods/220306), any team",
+      "colors": [],
+      "special": "",
+      "group": "Oddballs"
+     },
+     {
+      "id": "skin_burger_king",
+      "name": "The Burger King",
+      "tier": "Kingpin",
+      "price": 3000,
+      "hours": 30.0,
+      "limited": 0,
+      "description": "Garry's Mod model by BindyCot (Steam Workshop 2387084365), ported to CS:S, any team",
       "colors": [],
       "special": "",
       "group": "Oddballs"
