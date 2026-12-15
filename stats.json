@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T01:53:12Z",
+ "updated": "2026-12-15T02:03:13Z",
  "server": {
   "online": true,
   "map": "jb_lego_jail_v4",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -48,7 +48,7 @@
    {
     "name": "karam",
     "steamid64": "76561198083525963",
-    "value": 1.0,
+    "value": 1.1,
     "label": "hours played"
    }
   ]
