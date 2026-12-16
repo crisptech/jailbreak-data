@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:06:41Z",
+ "updated": "2026-12-16T03:21:43Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
@@ -80,9 +80,9 @@
   }
  ],
  "totals": {
-  "players_seen": 4,
+  "players_seen": 5,
   "rounds": 11,
-  "hours_played": 27
+  "hours_played": 28
  },
  "shop": {
   "currency": "Smokes",
