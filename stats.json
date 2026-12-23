@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T21:31:20Z",
+ "updated": "2026-12-23T21:41:22Z",
  "server": {
   "online": true,
   "map": "ba_iplay_jail",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -50,6 +50,12 @@
     "steamid64": "76561198083525963",
     "value": 1.1,
     "label": "hours played"
+   },
+   {
+    "name": "waosboy",
+    "steamid64": "76561198853443472",
+    "value": 0.1,
+    "label": "hours played"
    }
   ]
  },
@@ -80,7 +86,7 @@
   }
  ],
  "totals": {
-  "players_seen": 12,
+  "players_seen": 13,
   "rounds": 11,
   "hours_played": 28
  },
