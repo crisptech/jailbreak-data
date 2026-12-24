@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T01:41:47Z",
+ "updated": "2026-12-24T01:51:48Z",
  "server": {
   "online": true,
   "map": "ba_jail_electric_razor_v6_2012",
-  "players": 1,
+  "players": 3,
   "max_players": 32
  },
  "leaderboards": {
@@ -17,11 +17,18 @@
    {
     "name": "karaM",
     "steamid64": "76561198083525963",
-    "value": 2,
+    "value": 4,
     "label": "rounds as warden"
    }
   ],
-  "guard": [],
+  "guard": [
+   {
+    "name": "karaM",
+    "steamid64": "76561198083525963",
+    "value": 1,
+    "label": "rebels killed"
+   }
+  ],
   "prisoner": [
    {
     "name": "karaM",
@@ -36,6 +43,12 @@
     "steamid64": "76561198083525963",
     "value": 2,
     "label": "last requests won"
+   },
+   {
+    "name": "nsglilcnote",
+    "steamid64": "76561198977481648",
+    "value": 1,
+    "label": "last requests won"
    }
   ],
   "playtime": [
@@ -48,7 +61,7 @@
    {
     "name": "karaM",
     "steamid64": "76561198083525963",
-    "value": 1.1,
+    "value": 1.3,
     "label": "hours played"
    },
    {
@@ -67,16 +80,16 @@
    "prisoner_wins": 4
   },
   {
+   "name": "ba_jail_electric_razor_v6_2012",
+   "rounds": 4,
+   "guard_wins": 3,
+   "prisoner_wins": 1
+  },
+  {
    "name": "jb_lego_jail_v4",
    "rounds": 3,
    "guard_wins": 1,
    "prisoner_wins": 2
-  },
-  {
-   "name": "ba_jail_electric_razor_v6_2012",
-   "rounds": 2,
-   "guard_wins": 2,
-   "prisoner_wins": 0
   },
   {
    "name": "jb_avalanche",
@@ -86,8 +99,8 @@
   }
  ],
  "totals": {
-  "players_seen": 13,
-  "rounds": 11,
+  "players_seen": 15,
+  "rounds": 13,
   "hours_played": 28
  },
  "shop": {
