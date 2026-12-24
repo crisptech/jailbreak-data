@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T01:26:45Z",
+ "updated": "2026-12-24T01:41:47Z",
  "server": {
   "online": true,
-  "map": "ba_iplay_jail",
-  "players": 0,
+  "map": "ba_jail_electric_razor_v6_2012",
+  "players": 1,
   "max_players": 32
  },
  "leaderboards": {
@@ -15,7 +15,7 @@
     "label": "rounds as warden"
    },
    {
-    "name": "karam",
+    "name": "karaM",
     "steamid64": "76561198083525963",
     "value": 2,
     "label": "rounds as warden"
@@ -24,7 +24,7 @@
   "guard": [],
   "prisoner": [
    {
-    "name": "karam",
+    "name": "karaM",
     "steamid64": "76561198083525963",
     "value": 3,
     "label": "guards killed"
@@ -32,7 +32,7 @@
   ],
   "lr": [
    {
-    "name": "karam",
+    "name": "karaM",
     "steamid64": "76561198083525963",
     "value": 2,
     "label": "last requests won"
@@ -46,7 +46,7 @@
     "label": "hours played"
    },
    {
-    "name": "karam",
+    "name": "karaM",
     "steamid64": "76561198083525963",
     "value": 1.1,
     "label": "hours played"
