@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T02:11:51Z",
+ "updated": "2026-12-24T02:21:52Z",
  "server": {
   "online": true,
-  "map": "jb_lego_jail_v4",
+  "map": "jb_minecraft_z_v5e",
   "players": 5,
   "max_players": 32
  },
@@ -17,7 +17,7 @@
    {
     "name": "karaM",
     "steamid64": "76561198083525963",
-    "value": 5,
+    "value": 10,
     "label": "rounds as warden"
    }
   ],
@@ -37,8 +37,20 @@
     "label": "guards killed"
    },
    {
+    "name": "jacobpacheco33spicy",
+    "steamid64": "76561198645708680",
+    "value": 1,
+    "label": "guards killed"
+   },
+   {
     "name": "nsglilcnote",
     "steamid64": "76561198977481648",
+    "value": 1,
+    "label": "guards killed"
+   },
+   {
+    "name": "kotadennislee",
+    "steamid64": "76561199680807814",
     "value": 1,
     "label": "guards killed"
    }
@@ -61,24 +73,30 @@
    {
     "name": "hollow",
     "steamid64": "76561198326341040",
-    "value": 26.5,
+    "value": 26.8,
     "label": "hours played"
    },
    {
     "name": "karaM",
     "steamid64": "76561198083525963",
-    "value": 1.5,
+    "value": 1.8,
     "label": "hours played"
    },
    {
     "name": "jacobpacheco33spicy",
     "steamid64": "76561198645708680",
-    "value": 0.2,
+    "value": 0.5,
     "label": "hours played"
    },
    {
     "name": "nsglilcnote",
     "steamid64": "76561198977481648",
+    "value": 0.1,
+    "label": "hours played"
+   },
+   {
+    "name": "kotadennislee",
+    "steamid64": "76561199680807814",
     "value": 0.1,
     "label": "hours played"
    },
@@ -92,6 +110,12 @@
  },
  "maps": [
   {
+   "name": "jb_lego_jail_v4",
+   "rounds": 9,
+   "guard_wins": 1,
+   "prisoner_wins": 8
+  },
+  {
    "name": "ba_jail_electric_razor_v6_2012",
    "rounds": 7,
    "guard_wins": 3,
@@ -104,22 +128,22 @@
    "prisoner_wins": 4
   },
   {
-   "name": "jb_lego_jail_v4",
-   "rounds": 5,
-   "guard_wins": 1,
-   "prisoner_wins": 4
-  },
-  {
    "name": "jb_avalanche",
    "rounds": 1,
    "guard_wins": 1,
    "prisoner_wins": 0
+  },
+  {
+   "name": "jb_minecraft_z_v5e",
+   "rounds": 1,
+   "guard_wins": 0,
+   "prisoner_wins": 1
   }
  ],
  "totals": {
-  "players_seen": 15,
-  "rounds": 18,
-  "hours_played": 29
+  "players_seen": 16,
+  "rounds": 23,
+  "hours_played": 30
  },
  "shop": {
   "currency": "Smokes",
