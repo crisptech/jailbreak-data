@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:26:01Z",
+ "updated": "2026-12-25T17:36:02Z",
  "server": {
   "online": true,
   "map": "jb_new_summer_v2",
@@ -165,7 +165,7 @@
   }
  ],
  "totals": {
-  "players_seen": 18,
+  "players_seen": 19,
   "rounds": 39,
   "hours_played": 32
  },
