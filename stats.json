@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:28:42Z",
+ "updated": "2026-12-28T19:38:44Z",
  "server": {
   "online": true,
   "map": "jb_new_summer_v2",
@@ -125,6 +125,12 @@
     "label": "hours played"
    },
    {
+    "name": "amon gus",
+    "steamid64": "76561198713875030",
+    "value": 0.1,
+    "label": "hours played"
+   },
+   {
     "name": "alejandroramones24",
     "steamid64": "76561198936847427",
     "value": 0.1,
@@ -171,7 +177,7 @@
   }
  ],
  "totals": {
-  "players_seen": 23,
+  "players_seen": 24,
   "rounds": 39,
   "hours_played": 32
  },
