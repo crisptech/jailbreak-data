@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T20:56:09Z",
+ "updated": "2026-12-29T21:06:11Z",
  "server": {
   "online": true,
   "map": "jb_new_summer_v2",
-  "players": 1,
+  "players": 0,
   "max_players": 32
  },
  "leaderboards": {
@@ -177,7 +177,7 @@
   }
  ],
  "totals": {
-  "players_seen": 24,
+  "players_seen": 25,
   "rounds": 39,
   "hours_played": 32
  },
