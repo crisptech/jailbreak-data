@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:24:40Z",
+ "updated": "2027-01-02T01:39:41Z",
  "server": {
   "online": true,
   "map": "jb_new_summer_v2",
@@ -177,9 +177,9 @@
   }
  ],
  "totals": {
-  "players_seen": 27,
+  "players_seen": 28,
   "rounds": 39,
-  "hours_played": 32
+  "hours_played": 33
  },
  "shop": {
   "currency": "Smokes",
